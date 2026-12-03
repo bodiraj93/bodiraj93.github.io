@@ -41,6 +41,8 @@
 .museum .gallery { grid-template-columns: repeat(3, 1fr); }
 .museum .shot img { aspect-ratio: 3 / 4; object-fit: cover; width: 100%; }
 @media (max-width: 800px) { .museum .gallery { grid-template-columns: repeat(2, 1fr); } }
+.cmp th, .cmp td { width: auto; white-space: nowrap; }
+.cmp td:first-child, .cmp th:first-child { white-space: normal; }
 .cta { text-align: center; padding-bottom: 56px; }
 .cta .now { display: block; font: 700 clamp(44px, 9vw, 72px)/1.1 var(--display); color: var(--fire); }
 .cta p { max-width: 60ch; margin-inline: auto; }
@@ -68,7 +70,7 @@
     <span class="was">$14,900</span>
     <span class="tag">Firm · 28% off</span>
   </div>
-  <p class="claim">13% under market. 28% off the first price. Winter is here and it has to go now.</p>
+  <p class="claim">22% under comparable trucks. 28% off the first price. Winter is here and it has to go now.</p>
 
   <div class="duo">
     <figure class="card shot"><button type="button" data-full="g01-front" aria-label="The Carry: open full size"><img src="g01-front-sm.webp" alt="White 2005 Suzuki Carry with a gloss black hood and roof, parked outdoors"></button><figcaption><b>2005 Suzuki Carry</b>White with the black "panda" roof and hood. Photo taken before the repaint.</figcaption></figure>
@@ -114,29 +116,59 @@
 
 <section class="wrap block">
   <h2>The numbers</h2>
+  <p class="lede">Low kilometres cost money. Here is what the market charges for them, and where this truck lands.</p>
   <div class="why">
     <div class="card pad">
       <span class="big">$124 per 1,000 km</span>
       <h3>What the market pays for low km</h3>
-      <p>Two 2007 Carry 4x4s are for sale in Canada right now: one with 22,685 km at $13,000, and one with 39,650 km at $10,900. That is $2,100 for 16,965 km, or $124 for every 1,000 km.</p>
+      <p>Two 2007 Carry 4x4s are for sale in Canada right now: 22,685 km at $13,000, and 39,650 km at $10,900. That is $2,100 for 16,965 km, or $124 for every 1,000 km.</p>
     </div>
     <div class="card pad">
-      <span class="big">$13,750</span>
-      <h3>What this truck works out to</h3>
-      <p>This truck has 16,680 km. That is 6,005 km less than the $13,000 truck. At $124 per 1,000 km, that adds $745. Market value: about $13,750.</p>
+      <span class="big">22% under</span>
+      <h3>Against the trucks below</h3>
+      <p>Put every truck in the table at this truck's 16,680 km and the average price is $15,330. This one is $11,900. That is $3,430 less.</p>
     </div>
-    <div class="card pad">
-      <span class="big">13% under market</span>
-      <h3>$11,900 against $13,750</h3>
-      <p>You pay $1,850 less than the market number, and you also get new winter tires on alloys and a full refinishing kit.</p>
-    </div>
+  </div>
+  <div class="card pad" style="margin-top:16px;overflow-x:auto">
+    <table class="spec cmp">
+      <tr><th>For sale in Canada now</th><th>Km</th><th>Asking</th><th>Same truck at 16,680 km</th><th>This truck is</th></tr>
+      <tr><td>2007 Carry 4x4, Alberta</td><td>22,685</td><td>$13,000</td><td>$13,750</td><td><strong>13% less</strong></td></tr>
+      <tr><td>2007 Carry 4x4, AutoTrader</td><td>39,650</td><td>$10,900</td><td>$13,750</td><td><strong>13% less</strong></td></tr>
+      <tr><td>2010 Carry 4x4, Calgary dealer</td><td>31,000</td><td>$14,000</td><td>$15,780</td><td><strong>25% less</strong></td></tr>
+      <tr><td>2005 Carry 4x4 dump bed, Alberta</td><td>50,261</td><td>$13,900</td><td>$18,060</td><td><strong>34% less</strong></td></tr>
+      <tr><td><strong>This truck, 2005 Carry 4x4</strong></td><td><strong>16,680</strong></td><td><strong>$11,900</strong></td><td><strong>$11,900</strong></td><td>&nbsp;</td></tr>
+    </table>
+  </div>
+  <div class="why" style="margin-top:16px">
     <div class="card pad">
       <span class="big">28% off</span>
       <h3>From my first price</h3>
-      <p>Listed at $16,500, then $14,900, now $11,900. That is $4,600 off. $11,900 is firm. No tire kickers. No lowballers.</p>
+      <p>Listed at $16,500, then $14,900, now $11,900. That is $4,600 off.</p>
+    </div>
+    <div class="card pad">
+      <span class="big">$11,900 firm</span>
+      <h3>No tire kickers. No lowballers.</h3>
+      <p>The discount is already in the price.</p>
     </div>
   </div>
-  <p class="sub" style="margin-top:12px">Asking prices seen in December 2026 on Kijiji and AutoTrader. Dealers list the same DA63T 4x4 at $12,000 to $15,000.</p>
+  <p class="sub" style="margin-top:12px">Asking prices seen in December 2026 on Kijiji, AutoTrader and Dyna Motor Imports. Each truck is moved to 16,680 km at $124 per 1,000 km.</p>
+</section>
+
+<section class="wrap block">
+  <h2>Cared for since day one</h2>
+  <div class="duo">
+    <figure class="card shot"><button type="button" data-full="g19-stickers" aria-label="Door sill stickers: open full size"><img src="g19-stickers-sm.webp" alt="Japanese service and inspection stickers on the door sill of the Carry"></button><figcaption><b>The door sill</b>The original Japanese service stickers are still on it.</figcaption></figure>
+    <div class="card pad">
+      <ul class="plain">
+        <li><strong>The stickers are still there.</strong> The Japanese service and inspection stickers on the door sill go back to 2006. Nobody peeled them, because somebody kept this truck up.</li>
+        <li><strong>16,495 km at auction in Japan, 16,680 km today.</strong> The auction sheet is in the gallery.</li>
+        <li><strong>From Saitama.</strong> Lowland Saitama gets very little snow and almost no road salt. That is why the underbody is clean.</li>
+        <li><strong>Original owner's manual</strong> in its factory packaging.</li>
+        <li><strong>Full CBSA import file</strong> goes to the buyer.</li>
+        <li><strong>Stored indoors</strong> since it arrived in Winnipeg.</li>
+      </ul>
+    </div>
+  </div>
 </section>
 
 <section class="wrap block">
